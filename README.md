@@ -81,7 +81,7 @@ Teclab Instituto Técnico Superior | 2024–2026
 - Data Analyst Jr. y Análisis de Datos.
 - Business Intelligence y Reporting.
 - Data Quality y Data Operations.
-- Data Scientist Jr., con interés en NLP y Machine Learning.
+- Data Scientist Jr.
 
 ## Contacto
 
